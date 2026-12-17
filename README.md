@@ -1,12 +1,14 @@
 # Private AI Infrastructure Lab
 
-I ran Qwen 3B and 7B on a single NVIDIA T4 to see how quickly they could answer network engineers and how often they could spot a misconfigured BGP peer.
+Can a small AI assistant spot a router configuration error? I tested two versions of Qwen on a single NVIDIA T4 graphics card. The labels 3B and 7B refer to roughly three and seven billion model parameters.
+
+The routers use BGP to exchange routes between networks. Each network has an identifier called an autonomous system (AS) number. If one router expects its neighbour to use 65003 and the neighbour actually uses 65002, can the assistant tell an engineer which side to fix?
 
 ![Four requests finished in 7.83 seconds batched versus 19.54 serially. Qwen 7B with retrieval solved 6 of 12 cases. The AS rule solved 12.](assets/findings.svg)
 
-**I’d keep the AS check in Python.** With a troubleshooting note in the prompt, Qwen 7B identified all four healthy configurations but corrected only **2 of 8 faults**. The Python check got all 12 cases right. I’d use the model to explain the result and leave configuration changes to the engineer.
+**I’d use Python to check the network numbers.** With a troubleshooting note in the prompt, Qwen 7B identified all four healthy configurations but corrected only **2 of 8 faults**. The Python check got all 12 cases right. I’d use the model to explain the result and leave configuration changes to the engineer.
 
-[Inspect the copilot](labs/07_network_copilot/07_network_copilot.ipynb) · [Check the batch timings](labs/08_batching/results/load_summary.csv) · [Review the cost assumptions](labs/10_ownership_cost/results/inputs.json)
+[Inspect the copilot](labs/07_network_copilot/) · [Check the batch timings](labs/08_batching/results/load_summary.csv) · [Review the cost assumptions](labs/10_ownership_cost/results/inputs.json)
 
 ## Explore the experiments
 

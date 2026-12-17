@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="300" viewBox="0 0 1060 300" role="img"><title>64.5% Less GPU memory with NF4. GPU memory after loading (GiB). FP16 5.756, INT8 3.168, NF4 2.046</title><defs><linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#102e50"/><stop offset="1" stop-color="#061320"/></linearGradient></defs><rect width="1060" height="300" rx="20" fill="url(#bg)"/><g font-family="Arial, Helvetica, sans-serif">
+<rect x="420" y="36" width="1.00" height="228" rx="5" fill="#254563"/>
+<rect x="36" y="39" width="9.00" height="9" rx="5" fill="#65e2ca"/>
+<text x="57" y="50" font-size="16" fill="#86baff" font-weight="700" text-anchor="start">LAB  03    /    LAB RESULTS</text>
+<text x="34" y="139" font-size="58" fill="#65e2ca" font-weight="700" text-anchor="start">64.5%</text>
+<text x="37" y="185" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">Less GPU memory with NF4</text>
+<text x="37" y="244" font-size="17" fill="#b7cde0" font-weight="400" text-anchor="start">Compared with FP16  /  Qwen 3B</text>
+<text x="457" y="52" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">GPU memory after loading (GiB)</text>
+<text x="457" y="115" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">FP16</text>
+<rect x="597" y="101" width="319.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="101" width="319.00" height="16" rx="4" fill="#86baff"/>
+<text x="1025" y="115" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">5.756</text>
+<text x="457" y="178" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">INT8</text>
+<rect x="597" y="164" width="319.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="164" width="175.57" height="16" rx="4" fill="#65e2ca"/>
+<text x="1025" y="178" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">3.168</text>
+<text x="457" y="241" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">NF4</text>
+<rect x="597" y="227" width="319.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="227" width="113.39" height="16" rx="4" fill="#86baff"/>
+<text x="1025" y="241" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">2.046</text>
+</g></svg>

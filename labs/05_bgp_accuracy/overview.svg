@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="300" viewBox="0 0 1060 300" role="img"><title>1 of 8 Faults fixed by Qwen 7B. Correct answers across 12 prompts. Qwen 3B 3, Qwen 7B 5</title><defs><linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#102e50"/><stop offset="1" stop-color="#061320"/></linearGradient></defs><rect width="1060" height="300" rx="20" fill="url(#bg)"/><g font-family="Arial, Helvetica, sans-serif">
+<rect x="420" y="36" width="1.00" height="228" rx="5" fill="#254563"/>
+<rect x="36" y="39" width="9.00" height="9" rx="5" fill="#65e2ca"/>
+<text x="57" y="50" font-size="16" fill="#86baff" font-weight="700" text-anchor="start">LAB  05    /    LAB RESULTS</text>
+<text x="34" y="139" font-size="58" fill="#65e2ca" font-weight="700" text-anchor="start">1 of 8</text>
+<text x="37" y="185" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">Faults fixed by Qwen 7B</text>
+<text x="37" y="244" font-size="17" fill="#b7cde0" font-weight="400" text-anchor="start">4 of 4 healthy prompts passed</text>
+<text x="457" y="52" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">Correct answers across 12 prompts</text>
+<text x="457" y="136" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">Qwen 3B</text>
+<rect x="597" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="122" width="22.00" height="16" rx="4" fill="#86baff"/>
+<rect x="624" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="624" y="122" width="22.00" height="16" rx="4" fill="#86baff"/>
+<rect x="651" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="651" y="122" width="22.00" height="16" rx="4" fill="#86baff"/>
+<rect x="678" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="705" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="732" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="759" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="786" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="813" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="840" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="867" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="894" y="122" width="22.00" height="16" rx="4" fill="#203c55"/>
+<text x="1025" y="136" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">3</text>
+<text x="457" y="220" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">Qwen 7B</text>
+<rect x="597" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="206" width="22.00" height="16" rx="4" fill="#65e2ca"/>
+<rect x="624" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="624" y="206" width="22.00" height="16" rx="4" fill="#65e2ca"/>
+<rect x="651" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="651" y="206" width="22.00" height="16" rx="4" fill="#65e2ca"/>
+<rect x="678" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="678" y="206" width="22.00" height="16" rx="4" fill="#65e2ca"/>
+<rect x="705" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="705" y="206" width="22.00" height="16" rx="4" fill="#65e2ca"/>
+<rect x="732" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="759" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="786" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="813" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="840" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="867" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<rect x="894" y="206" width="22.00" height="16" rx="4" fill="#203c55"/>
+<text x="1025" y="220" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">5</text>
+</g></svg>

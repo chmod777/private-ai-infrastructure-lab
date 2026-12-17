@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="300" viewBox="0 0 1060 300" role="img"><title>1.60 s Until the first token appears. Input tokens and first response time (ms). 128 56, 512 180, 1 024 352, 2 048 719, 4 096 1597</title><defs><linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#102e50"/><stop offset="1" stop-color="#061320"/></linearGradient></defs><rect width="1060" height="300" rx="20" fill="url(#bg)"/><g font-family="Arial, Helvetica, sans-serif">
+<rect x="420" y="36" width="1.00" height="228" rx="5" fill="#254563"/>
+<rect x="36" y="39" width="9.00" height="9" rx="5" fill="#65e2ca"/>
+<text x="57" y="50" font-size="16" fill="#86baff" font-weight="700" text-anchor="start">LAB  02    /    LAB RESULTS</text>
+<text x="34" y="139" font-size="58" fill="#65e2ca" font-weight="700" text-anchor="start">1.60 s</text>
+<text x="37" y="185" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">Until the first token appears</text>
+<text x="37" y="244" font-size="17" fill="#b7cde0" font-weight="400" text-anchor="start">4,096 input tokens  /  Qwen 3B</text>
+<text x="457" y="52" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">Input tokens and first response time (ms)</text>
+<text x="457" y="103" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">128</text>
+<rect x="597" y="89" width="319.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="89" width="11.19" height="16" rx="4" fill="#86baff"/>
+<text x="1025" y="103" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">56</text>
+<text x="457" y="140" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">512</text>
+<rect x="597" y="126" width="319.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="126" width="35.95" height="16" rx="4" fill="#65e2ca"/>
+<text x="1025" y="140" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">180</text>
+<text x="457" y="178" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">1 024</text>
+<rect x="597" y="164" width="319.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="164" width="70.31" height="16" rx="4" fill="#86baff"/>
+<text x="1025" y="178" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">352</text>
+<text x="457" y="216" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">2 048</text>
+<rect x="597" y="202" width="319.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="202" width="143.62" height="16" rx="4" fill="#65e2ca"/>
+<text x="1025" y="216" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">719</text>
+<text x="457" y="253" font-size="18" fill="#b7cde0" font-weight="400" text-anchor="start">4 096</text>
+<rect x="597" y="239" width="319.00" height="16" rx="4" fill="#203c55"/>
+<rect x="597" y="239" width="319.00" height="16" rx="4" fill="#86baff"/>
+<text x="1025" y="253" font-size="19" fill="#f2f8ff" font-weight="700" text-anchor="end">1597</text>
+</g></svg>
