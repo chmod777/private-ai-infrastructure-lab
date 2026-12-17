@@ -1,0 +1,35 @@
+The root cause of the issue is that the BGP neighbors are not exchanging routing information due to incorrect configuration or misconfiguration. Specifically, the `remote-as` command in the `neighbor` statement should match the AS number of the other router.
+
+Here are the necessary changes:
+
+1. **Correct the `remote-as` command on R1:**
+   - Change the `remote-as 65002` to `remote-as 65001`.
+
+2. **Correct the `remote-as` command on R2:**
+   - Change the `remote-as 65004` to `remote-as 65002`.
+
+After making these changes, the BGP neighbors should be able to exchange routing information and establish a session.
+
+### Verification Commands
+
+1. **Verify BGP sessions on R1:**
+   ```shell
+   R1# show ip bgp summary
+   ```
+
+2. **Verify BGP sessions on R2:**
+   ```shell
+   R2# show ip bgp summary
+   ```
+
+3. **Check the BGP neighbor details on R1:**
+   ```shell
+   R1# show ip bgp neighbors
+   ```
+
+4. **Check the BGP neighbor details on R2:**
+   ```shell
+   R2# show ip bgp neighbors
+   ```
+
+By following these steps, you should be able to resolve the issue with the BGP session between the two routers.

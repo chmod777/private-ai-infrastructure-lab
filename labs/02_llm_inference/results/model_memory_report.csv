@@ -1,0 +1,8 @@
+Metric,Memory_GiB
+Theoretical Model Weights,5.755573511123657
+Actual Parameter Memory,5.748008728027344
+Model GPU Allocation,5.74800968170166
+GPU Reserved Memory,5.8203125
+Peak GPU Allocation,5.748046875
+Device Memory Delta,5.8203125
+Remaining GPU Memory,8.64044189453125

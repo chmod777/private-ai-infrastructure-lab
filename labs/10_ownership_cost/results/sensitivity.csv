@@ -1,0 +1,8 @@
+scenario,spend_3y,TCO_3y,delta
+Reference,66178,183963,0
+Energy +50%,70141,187926,3963
+Staff +25%,66178,212838,28875
+Twice as many incidents,66178,200163,16200
+No expansion,51133,164190,-19773
+Outsourced labor,235578,237863,53900
+New rack allowance,78178,195963,12000

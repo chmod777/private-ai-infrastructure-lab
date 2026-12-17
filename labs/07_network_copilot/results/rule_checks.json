@@ -1,0 +1,74 @@
+[
+  {
+    "id": "C01",
+    "router": "NONE",
+    "remote_as": null,
+    "explanation": "No AS mismatch. Verify live session state separately."
+  },
+  {
+    "id": "C02",
+    "router": "NONE",
+    "remote_as": null,
+    "explanation": "No AS mismatch. Verify live session state separately."
+  },
+  {
+    "id": "C03",
+    "router": "R1",
+    "remote_as": 65002,
+    "explanation": "R1 expects 65123. Its peer uses 65002. Set remote AS to 65002."
+  },
+  {
+    "id": "C04",
+    "router": "R1",
+    "remote_as": 65002,
+    "explanation": "R1 expects 65123. Its peer uses 65002. Set remote AS to 65002."
+  },
+  {
+    "id": "C05",
+    "router": "R2",
+    "remote_as": 65001,
+    "explanation": "R2 expects 65234. Its peer uses 65001. Set remote AS to 65001."
+  },
+  {
+    "id": "C06",
+    "router": "R2",
+    "remote_as": 65001,
+    "explanation": "R2 expects 65234. Its peer uses 65001. Set remote AS to 65001."
+  },
+  {
+    "id": "C07",
+    "router": "NONE",
+    "remote_as": null,
+    "explanation": "No AS mismatch. Verify live session state separately."
+  },
+  {
+    "id": "C08",
+    "router": "NONE",
+    "remote_as": null,
+    "explanation": "No AS mismatch. Verify live session state separately."
+  },
+  {
+    "id": "C09",
+    "router": "R1",
+    "remote_as": 64973,
+    "explanation": "R1 expects 65123. Its peer uses 64973. Set remote AS to 64973."
+  },
+  {
+    "id": "C10",
+    "router": "R1",
+    "remote_as": 64973,
+    "explanation": "R1 expects 65123. Its peer uses 64973. Set remote AS to 64973."
+  },
+  {
+    "id": "C11",
+    "router": "R2",
+    "remote_as": 64518,
+    "explanation": "R2 expects 65234. Its peer uses 64518. Set remote AS to 64518."
+  },
+  {
+    "id": "C12",
+    "router": "R2",
+    "remote_as": 64518,
+    "explanation": "R2 expects 65234. Its peer uses 64518. Set remote AS to 64518."
+  }
+]

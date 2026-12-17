@@ -1,0 +1,55 @@
+To check for an AS mismatch between the two BGP neighbors, you can use the following command on both R1 and R2:
+
+```shell
+show ip bgp summary
+```
+
+This command will display a summary of all BGP neighbors, including their AS numbers. If there is an AS mismatch, it will be clearly visible in the output.
+
+Here's how to interpret the output:
+
+- **Local AS**: This is the AS number configured on the router itself.
+- **Remote AS**: This is the AS number configured for the neighbor.
+- **BGP State**: This indicates the current state of the BGP session with the neighbor.
+
+If the `Remote AS` value does not match the AS number that was configured in the `neighbor` statement, then there is an AS mismatch.
+
+For example, if the output shows:
+```
+Router# show ip bgp summary
+
+BGP router identifier 10.0.0.1, local AS number 65001
+...
+Neighbor        V     AS MsgRcvd MsgSent   Bytes In   Bytes Out QID
+10.0.0.2        4    65002      10       10      1234      5678 0x0
+```
+
+In this case, the `Remote AS` is 65002, which matches the AS number configured in the `neighbor` statement on R1 (`remote-as 65002`). Therefore, there is no AS mismatch.
+
+If there were an AS mismatch, the output would show a different `Remote AS` value than what was configured.
+
+### Recommendations
+
+If you find an AS mismatch, you should correct it by updating the `remote-as` configuration on one or both routers to match the other's AS number.
+
+#### Example Commands to Correct AS Mismatch
+
+On R1:
+```shell
+configure terminal
+router bgp 65001
+ neighbor 10.0.0.2 remote-as 65002
+end
+write memory
+```
+
+On R2:
+```shell
+configure terminal
+router bgp 65002
+ neighbor 10.0.0.1 remote-as 65001
+end
+write memory
+```
+
+After making these changes, verify the BGP state again using the `show ip bgp summary` command to ensure that the BGP sessions are established correctly.

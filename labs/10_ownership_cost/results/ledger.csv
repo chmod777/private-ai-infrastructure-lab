@@ -1,0 +1,131 @@
+year,option,category,item,hours,spend,allocated,full
+1,On-site,Hardware,"Initial | chassis, CPU, RAM, NVMe, NIC, redundant PSU",0,17000,0,17000
+1,On-site,Hardware,Initial | accelerators,0,9000,0,9000
+1,On-site,Hardware,shared_storage,0,3500,0,3500
+1,On-site,Hardware,network_optics,0,1800,0,1800
+1,On-site,Hardware,rack_fitout,0,0,0,0
+1,On-site,Labor,Design and sizing,24,0.0,1800.0,1800.0
+1,On-site,Labor,Procurement and rack installation,24,0.0,1800.0,1800.0
+1,On-site,Labor,"OS, drivers, firmware and network",32,0.0,2400.0,2400.0
+1,On-site,Labor,"Serving, RAG and access controls",56,0.0,4200.0,4200.0
+1,On-site,Labor,Performance tests and acceptance,32,0.0,2400.0,2400.0
+1,On-site,Labor,Documentation and training,16,0.0,1200.0,1200.0
+1,On-site,Labor,Infrastructure operations per node,72,0.0,5400.0,5400.0
+1,On-site,Labor,Monitoring and security,72,0.0,5400.0,5400.0
+1,On-site,Labor,RAG content and quality tests,96,0.0,7200.0,7200.0
+1,On-site,Labor,Backups and recovery drills,36,0.0,2700.0,2700.0
+1,On-site,Labor,Capacity review and change management,36,0.0,2700.0,2700.0
+1,On-site,Labor,Incidents and postmortems,72,0.0,5400.0,5400.0
+1,On-site,Labor,"Model, driver and runtime upgrades with regression tests",48,0.0,3600.0,3600.0
+1,On-site,Energy,IT power,0,1590.9912,0,1590.9912
+1,On-site,Energy,Cooling and facility electrical losses,0,715.9460399999999,0,715.9460399999999
+1,On-site,Facility,Existing space share,0,0,685.7142857142856,685.7142857142856
+1,On-site,Operations,Hardware support,0,2504.0,0,2504.0
+1,On-site,Operations,Software subscriptions,0,0,0,0
+1,On-site,Operations,Backup storage,0,1080,0,1080
+1,On-site,Operations,Incremental network services,0,720,0,720
+1,GPU cloud,Labor,Integration and acceptance,120,0.0,9000.0,9000.0
+1,GPU cloud,Labor,Operations and governance,300,0.0,22500.0,22500.0
+1,API,Labor,Integration and acceptance,72,0.0,5400.0,5400.0
+1,API,Labor,Operations and governance,144,0.0,10800.0,10800.0
+1,Seats,Labor,Integration and acceptance,24,0.0,1800.0,1800.0
+1,Seats,Labor,Operations and governance,60,0.0,4500.0,4500.0
+1,GPU cloud,Operations,Complete GPU VM rental,0,21900.0,0,21900.0
+1,GPU cloud,Operations,Cloud storage and network,0,2160,0,2160
+1,API,Operations,Model usage,0,2185.92,0,2185.92
+1,API,Operations,Application hosting,0,1140,0,1140
+1,Seats,Operations,Named users,0,27600.0,0,27600.0
+2,On-site,Labor,Infrastructure operations per node,72,0.0,5400.0,5400.0
+2,On-site,Labor,Monitoring and security,72,0.0,5400.0,5400.0
+2,On-site,Labor,RAG content and quality tests,96,0.0,7200.0,7200.0
+2,On-site,Labor,Backups and recovery drills,36,0.0,2700.0,2700.0
+2,On-site,Labor,Capacity review and change management,36,0.0,2700.0,2700.0
+2,On-site,Labor,Incidents and postmortems,72,0.0,5400.0,5400.0
+2,On-site,Labor,"Model, driver and runtime upgrades with regression tests",48,0.0,3600.0,3600.0
+2,On-site,Energy,IT power,0,1590.9912,0,1590.9912
+2,On-site,Energy,Cooling and facility electrical losses,0,715.9460399999999,0,715.9460399999999
+2,On-site,Facility,Existing space share,0,0,685.7142857142856,685.7142857142856
+2,On-site,Operations,Hardware support,0,2504.0,0,2504.0
+2,On-site,Operations,Software subscriptions,0,0,0,0
+2,On-site,Operations,Backup storage,0,1080,0,1080
+2,On-site,Operations,Incremental network services,0,720,0,720
+2,GPU cloud,Labor,Operations and governance,300,0.0,22500.0,22500.0
+2,API,Labor,Operations and governance,144,0.0,10800.0,10800.0
+2,Seats,Labor,Operations and governance,60,0.0,4500.0,4500.0
+2,GPU cloud,Operations,Complete GPU VM rental,0,21900.0,0,21900.0
+2,GPU cloud,Operations,Cloud storage and network,0,2160,0,2160
+2,API,Operations,Model usage,0,2623.104,0,2623.104
+2,API,Operations,Application hosting,0,1140,0,1140
+2,Seats,Operations,Named users,0,33120.0,0,33120.0
+3,On-site,Hardware,"Scale out | chassis, CPU, RAM, NVMe, NIC, redundant PSU",0,8500,0,8500
+3,On-site,Hardware,Scale out | accelerators,0,4500,0,4500
+3,On-site,Labor,"Install, migrate, validate and roll back if needed",24,0.0,1800.0,1800.0
+3,On-site,Labor,Infrastructure operations per node,108,0.0,8100.0,8100.0
+3,On-site,Labor,Monitoring and security,72,0.0,5400.0,5400.0
+3,On-site,Labor,RAG content and quality tests,96,0.0,7200.0,7200.0
+3,On-site,Labor,Backups and recovery drills,36,0.0,2700.0,2700.0
+3,On-site,Labor,Capacity review and change management,36,0.0,2700.0,2700.0
+3,On-site,Labor,Incidents and postmortems,72,0.0,5400.0,5400.0
+3,On-site,Labor,"Model, driver and runtime upgrades with regression tests",48,0.0,3600.0,3600.0
+3,On-site,Energy,IT power,0,2283.9948,0,2283.9948
+3,On-site,Energy,Cooling and facility electrical losses,0,1027.79766,0,1027.79766
+3,On-site,Facility,Existing space share,0,0,914.2857142857142,914.2857142857142
+3,On-site,Operations,Hardware support,0,3544.0,0,3544.0
+3,On-site,Operations,Software subscriptions,0,0,0,0
+3,On-site,Operations,Backup storage,0,1080,0,1080
+3,On-site,Operations,Incremental network services,0,720,0,720
+3,GPU cloud,Labor,Operations and governance,300,0.0,22500.0,22500.0
+3,API,Labor,Operations and governance,144,0.0,10800.0,10800.0
+3,Seats,Labor,Operations and governance,60,0.0,4500.0,4500.0
+3,GPU cloud,Operations,Complete GPU VM rental,0,32850.0,0,32850.0
+3,GPU cloud,Operations,Cloud storage and network,0,2160,0,2160
+3,API,Operations,Model usage,0,3147.7248,0,3147.7248
+3,API,Operations,Application hosting,0,1140,0,1140
+3,Seats,Operations,Named users,0,39744.0,0,39744.0
+4,On-site,Labor,Infrastructure operations per node,108,0.0,8100.0,8100.0
+4,On-site,Labor,Monitoring and security,72,0.0,5400.0,5400.0
+4,On-site,Labor,RAG content and quality tests,96,0.0,7200.0,7200.0
+4,On-site,Labor,Backups and recovery drills,36,0.0,2700.0,2700.0
+4,On-site,Labor,Capacity review and change management,36,0.0,2700.0,2700.0
+4,On-site,Labor,Incidents and postmortems,72,0.0,5400.0,5400.0
+4,On-site,Labor,"Model, driver and runtime upgrades with regression tests",48,0.0,3600.0,3600.0
+4,On-site,Energy,IT power,0,2283.9948,0,2283.9948
+4,On-site,Energy,Cooling and facility electrical losses,0,1027.79766,0,1027.79766
+4,On-site,Facility,Existing space share,0,0,914.2857142857142,914.2857142857142
+4,On-site,Operations,Hardware support,0,3544.0,0,3544.0
+4,On-site,Operations,Software subscriptions,0,0,0,0
+4,On-site,Operations,Backup storage,0,1080,0,1080
+4,On-site,Operations,Incremental network services,0,720,0,720
+4,GPU cloud,Labor,Operations and governance,300,0.0,22500.0,22500.0
+4,API,Labor,Operations and governance,144,0.0,10800.0,10800.0
+4,Seats,Labor,Operations and governance,60,0.0,4500.0,4500.0
+4,GPU cloud,Operations,Complete GPU VM rental,0,32850.0,0,32850.0
+4,GPU cloud,Operations,Cloud storage and network,0,2160,0,2160
+4,API,Operations,Model usage,0,3781.6416,0,3781.6416
+4,API,Operations,Application hosting,0,1140,0,1140
+4,Seats,Operations,Named users,0,47748.0,0,47748.0
+5,On-site,Hardware,"Refresh | chassis, CPU, RAM, NVMe, NIC, redundant PSU",0,17000,0,17000
+5,On-site,Hardware,Refresh | accelerators,0,9000,0,9000
+5,On-site,Labor,"Install, migrate, validate and roll back if needed",48,0.0,3600.0,3600.0
+5,On-site,Labor,Infrastructure operations per node,108,0.0,8100.0,8100.0
+5,On-site,Labor,Monitoring and security,72,0.0,5400.0,5400.0
+5,On-site,Labor,RAG content and quality tests,96,0.0,7200.0,7200.0
+5,On-site,Labor,Backups and recovery drills,36,0.0,2700.0,2700.0
+5,On-site,Labor,Capacity review and change management,36,0.0,2700.0,2700.0
+5,On-site,Labor,Incidents and postmortems,72,0.0,5400.0,5400.0
+5,On-site,Labor,"Model, driver and runtime upgrades with regression tests",48,0.0,3600.0,3600.0
+5,On-site,Energy,IT power,0,2283.9948,0,2283.9948
+5,On-site,Energy,Cooling and facility electrical losses,0,1027.79766,0,1027.79766
+5,On-site,Facility,Existing space share,0,0,914.2857142857142,914.2857142857142
+5,On-site,Operations,Hardware support,0,3544.0,0,3544.0
+5,On-site,Operations,Software subscriptions,0,0,0,0
+5,On-site,Operations,Backup storage,0,1080,0,1080
+5,On-site,Operations,Incremental network services,0,720,0,720
+5,GPU cloud,Labor,Operations and governance,300,0.0,22500.0,22500.0
+5,API,Labor,Operations and governance,144,0.0,10800.0,10800.0
+5,Seats,Labor,Operations and governance,60,0.0,4500.0,4500.0
+5,GPU cloud,Operations,Complete GPU VM rental,0,32850.0,0,32850.0
+5,GPU cloud,Operations,Cloud storage and network,0,2160,0,2160
+5,API,Operations,Model usage,0,4546.7136,0,4546.7136
+5,API,Operations,Application hosting,0,1140,0,1140
+5,Seats,Operations,Named users,0,57408.0,0,57408.0

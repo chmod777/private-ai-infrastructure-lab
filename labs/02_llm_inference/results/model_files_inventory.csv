@@ -1,0 +1,10 @@
+Filename,Size_MiB
+config.json,0.0006303787231445312
+generation_config.json,0.00023174285888671875
+merges.txt,1.5943899154663086
+model-00001-of-00002.safetensors,4727.897933959961
+model-00002-of-00002.safetensors,1158.1103286743164
+model.safetensors.index.json,0.03393268585205078
+tokenizer.json,6.705899238586426
+tokenizer_config.json,0.006966590881347656
+vocab.json,2.6481943130493164

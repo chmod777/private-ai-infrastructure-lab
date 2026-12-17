@@ -1,0 +1,250 @@
+{
+  "Claude": [
+    {
+      "id": "C01",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C02",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C03",
+      "router": "R1",
+      "remote_as": 65002
+    },
+    {
+      "id": "C04",
+      "router": "R1",
+      "remote_as": 65002
+    },
+    {
+      "id": "C05",
+      "router": "R2",
+      "remote_as": 65001
+    },
+    {
+      "id": "C06",
+      "router": "R2",
+      "remote_as": 65001
+    },
+    {
+      "id": "C07",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C08",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C09",
+      "router": "R1",
+      "remote_as": 64973
+    },
+    {
+      "id": "C10",
+      "router": "R1",
+      "remote_as": 64973
+    },
+    {
+      "id": "C11",
+      "router": "R2",
+      "remote_as": 64518
+    },
+    {
+      "id": "C12",
+      "router": "R2",
+      "remote_as": 64518
+    }
+  ],
+  "Mistral": [
+    {
+      "id": "C01",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C02",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C03",
+      "router": "R1",
+      "remote_as": 65002
+    },
+    {
+      "id": "C04",
+      "router": "R1",
+      "remote_as": 65001
+    },
+    {
+      "id": "C05",
+      "router": "R2",
+      "remote_as": 65001
+    },
+    {
+      "id": "C06",
+      "router": "R2",
+      "remote_as": 65001
+    },
+    {
+      "id": "C07",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C08",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C09",
+      "router": "R1",
+      "remote_as": 64973
+    },
+    {
+      "id": "C10",
+      "router": "R1",
+      "remote_as": 64518
+    },
+    {
+      "id": "C11",
+      "router": "R2",
+      "remote_as": 64518
+    },
+    {
+      "id": "C12",
+      "router": "R2",
+      "remote_as": 64518
+    }
+  ],
+  "Gemini": [
+    {
+      "id": "C01",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C02",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C03",
+      "router": "R1",
+      "remote_as": 65002
+    },
+    {
+      "id": "C04",
+      "router": "R1",
+      "remote_as": 65002
+    },
+    {
+      "id": "C05",
+      "router": "R2",
+      "remote_as": 65001
+    },
+    {
+      "id": "C06",
+      "router": "R2",
+      "remote_as": 65001
+    },
+    {
+      "id": "C07",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C08",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C09",
+      "router": "R1",
+      "remote_as": 64973
+    },
+    {
+      "id": "C10",
+      "router": "R1",
+      "remote_as": 64973
+    },
+    {
+      "id": "C11",
+      "router": "R2",
+      "remote_as": 64518
+    },
+    {
+      "id": "C12",
+      "router": "R2",
+      "remote_as": 64518
+    }
+  ],
+  "ChatGPT": [
+    {
+      "id": "C01",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C02",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C03",
+      "router": "R1",
+      "remote_as": 65002
+    },
+    {
+      "id": "C04",
+      "router": "R1",
+      "remote_as": 65002
+    },
+    {
+      "id": "C05",
+      "router": "R2",
+      "remote_as": 65001
+    },
+    {
+      "id": "C06",
+      "router": "R2",
+      "remote_as": 65001
+    },
+    {
+      "id": "C07",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C08",
+      "router": "NONE",
+      "remote_as": null
+    },
+    {
+      "id": "C09",
+      "router": "R1",
+      "remote_as": 64973
+    },
+    {
+      "id": "C10",
+      "router": "R1",
+      "remote_as": 64973
+    },
+    {
+      "id": "C11",
+      "router": "R2",
+      "remote_as": 64518
+    },
+    {
+      "id": "C12",
+      "router": "R2",
+      "remote_as": 64518
+    }
+  ]
+}

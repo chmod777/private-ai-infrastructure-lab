@@ -1,0 +1,47 @@
+### Configuration Inventory
+
+| Router Name | Local IP Address | Local Autonomous System Number (AS) | Neighbor IP Address | Configured Remote Autonomous System Number (AS) |
+|-------------|------------------|-----------------------------------|---------------------|------------------------------------------------|
+| R1          | 10.0.0.1         | 65001                             | 10.0.0.2             | 65003                                         |
+| R2          | 10.0.0.2         | 65002                             | 10.0.0.1             | 65001                                         |
+
+### Consistency Validation
+
+- **R1**: Configured remote AS is 65003, but the actual local AS is 65001.
+- **R2**: Configured remote AS is 65001, but the actual local AS is 65002.
+
+### Root Cause
+
+The root cause of the issue is that the configured remote autonomous system numbers do not match between the two routers. Specifically, R1 is configured to use AS 65003 as its neighbor's AS, while R2 is configured to use AS 65001 as its neighbor's AS.
+
+### Remediation
+
+To resolve the issue, the configured remote autonomous system numbers must be consistent across both routers. The correct configuration should be:
+
+```plaintext
+router bgp 65001
+ neighbor 10.0.0.2 remote-as 65001
+
+router bgp 65002
+ neighbor 10.0.0.1 remote-as 65002
+```
+
+### Verification Commands
+
+1. **Check BGP Neighbors on R1:**
+
+   ```plaintext
+   show ip bgp neighbors
+   ```
+
+   Expected Outcome: The output should show a neighbor entry with the IP address 10.0.0.2 and the remote AS set to 65001.
+
+2. **Check BGP Neighbors on R2:**
+
+   ```plaintext
+   show ip bgp neighbors
+   ```
+
+   Expected Outcome: The output should show a neighbor entry with the IP address 10.0.0.1 and the remote AS set to 65002.
+
+By making these changes, the BGP sessions between R1 and R2 should be established successfully.

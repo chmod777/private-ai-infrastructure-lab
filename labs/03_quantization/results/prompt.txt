@@ -1,0 +1,12 @@
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Two directly connected Cisco IOS routers have verified IP reachability but eBGP is down.
+R1 address 10.0.0.1/30
+router bgp 65001
+ neighbor 10.0.0.2 remote-as 65003
+R2 address 10.0.0.2/30
+router bgp 65002
+ neighbor 10.0.0.1 remote-as 65001
+Identify the root cause, explain it, give only necessary changes and verification commands.<|im_end|>
+<|im_start|>assistant

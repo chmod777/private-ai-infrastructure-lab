@@ -1,0 +1,9 @@
+owner,action,status
+Facilities,"Check spare rack units, weight, depth, cable clearance, A/B feeds and cooling density. Quote PDU, UPS, HVAC, construction and installation if capacity is exhausted.",Review required
+Hardware,"Confirm complete server BOM, GPU count, interconnects, optics, delivery, warranty, spares and end-of-life disposal. Remove separate GPUs if bundled.",Review required
+Operations,"Price on-call coverage, major outages, escalations, vendor SLA, incident downtime and additional hires. Replace internal time allocations with new payroll where appropriate.",Review required
+Scale up,"Price additional cards, host upgrades, migration labor, power delta and retesting. Use year-specific extras for nonstandard purchases.",Review required
+Continuity,"Price secondary site, replication links, dual fabrics, off-site storage, standby capacity and disaster recovery exercises.",Review required
+Model lifecycle,"Review model license, provenance, red teaming, evaluation sets, rollback storage, index refresh, quality drift, compliance and audit retention.",Review required
+Procurement,"Confirm lead times, financing, price escalation, currency risk and residual value. Calendar delay is separate from person-hours.",Review required
+Alternatives,"Check enterprise terms, quotas, residency, exit costs, billable reasoning, retrieval, network egress and equivalent support. Seats may require a separate API contract.",Review required

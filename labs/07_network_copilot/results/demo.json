@@ -1,0 +1,5 @@
+{
+  "verified": "R1 expects 65003. Its peer uses 65002. Set remote AS to 65002.",
+  "model_answer": "```json\n{\n  \"router\": \"R2\",\n  \"remote_as\": 65003\n}\n```",
+  "exact_json_match": false
+}

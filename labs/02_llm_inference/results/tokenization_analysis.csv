@@ -1,0 +1,7 @@
+Category,Characters,Tokens,Chars_Per_Token,KV_Cache_KiB
+Natural Language,26,6,4.333333333333333,216.0
+Cisco CLI,19,5,3.8,180.0
+IPv4 Address,18,18,1.0,648.0
+BGP Configuration,92,58,1.5862068965517242,2088.0
+OpenStack Error,75,17,4.411764705882353,612.0
+Ansible,121,40,3.025,1440.0

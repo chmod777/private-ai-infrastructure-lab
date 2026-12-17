@@ -1,0 +1,59 @@
+The root cause of the issue is that the BGP sessions between R1 and R2 are not established due to incorrect configuration or misconfiguration of the BGP neighbors.
+
+To resolve this issue, you need to ensure that the BGP neighbors are correctly configured on both routers. Here are the necessary changes and verification commands:
+
+### Changes
+
+1. **Configure BGP on R1:**
+   - Ensure that the BGP process is enabled and the router ID is set correctly.
+   - Configure the neighbor with the correct IP address and AS number.
+
+   ```plaintext
+   R1(config)# router bgp 65001
+   R1(config-router)# neighbor 10.0.0.2 remote-as 65003
+   ```
+
+2. **Configure BGP on R2:**
+   - Ensure that the BGP process is enabled and the router ID is set correctly.
+   - Configure the neighbor with the correct IP address and AS number.
+
+   ```plaintext
+   R2(config)# router bgp 65002
+   R2(config-router)# neighbor 10.0.0.1 remote-as 65001
+   ```
+
+### Verification Commands
+
+1. **Verify BGP Neighbors on R1:**
+
+   ```plaintext
+   R1# show ip bgp neighbors
+   ```
+
+   This command will display the status of the BGP neighbors, including the state (up or down) and the AS number.
+
+2. **Verify BGP Neighbors on R2:**
+
+   ```plaintext
+   R2# show ip bgp neighbors
+   ```
+
+   This command will display the status of the BGP neighbors, including the state (up or down) and the AS number.
+
+3. **Check BGP Configuration on R1:**
+
+   ```plaintext
+   R1# show running-config | section bgp
+   ```
+
+   This command will display the current BGP configuration on R1, ensuring that the neighbor configuration is correct.
+
+4. **Check BGP Configuration on R2:**
+
+   ```plaintext
+   R2# show running-config | section bgp
+   ```
+
+   This command will display the current BGP configuration on R2, ensuring that the neighbor configuration is correct.
+
+By following these steps, you should be able to establish the BGP sessions between R1 and R2, allowing them to exchange routing information and establish an eBGP connection.

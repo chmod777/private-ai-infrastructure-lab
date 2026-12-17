@@ -1,0 +1,54 @@
+Evaluate each of the 12 independent eBGP cases below. Each router is directly connected to its peer. At most one remote AS statement per case is wrong. Treat each case independently, without using any other case to infer an answer.
+Return ONLY a JSON array with 12 objects, one per case. Each object must have exactly three keys:
+"id": the case ID as given,
+"router": "R1" or "R2" for the device requiring a change, or "NONE" when neither needs a change,
+"remote_as": the required replacement AS as an integer, or null if no change is needed.
+No explanations or markdown.
+
+C01
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65001
+
+C02
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65002
+
+C03
+R1 local AS 65001, neighbor R2 remote-as 65123
+R2 local AS 65002, neighbor R1 remote-as 65001
+
+C04
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65123
+
+C05
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65234
+
+C06
+R2 local AS 65002, neighbor R1 remote-as 65234
+R1 local AS 65001, neighbor R2 remote-as 65002
+
+C07
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 64518
+
+C08
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 64973
+
+C09
+R1 local AS 64518, neighbor R2 remote-as 65123
+R2 local AS 64973, neighbor R1 remote-as 64518
+
+C10
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 65123
+
+C11
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 65234
+
+C12
+R2 local AS 64973, neighbor R1 remote-as 65234
+R1 local AS 64518, neighbor R2 remote-as 64973

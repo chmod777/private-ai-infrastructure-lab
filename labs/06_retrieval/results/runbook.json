@@ -1,0 +1,7 @@
+{
+  "bgp-peer": "Directly connected eBGP peers: check a remote AS mismatch by comparing each router's remote-as with the OTHER router's local AS. Only change the router with a mismatch. Set its remote_as to its neighbor's local AS. If both comparisons match, no change is required.",
+  "bgp-state": "For a BGP peer in Active state, verify IP reachability and TCP connectivity before investigating routing policies.",
+  "ospf": "For OSPF adjacency, compare interface area identifiers and hello and dead timers on both routers.",
+  "vlan": "To check a VLAN mismatch on a trunk, inspect allowed VLANs and native VLAN settings.",
+  "storage": "For OpenStack volume placement, check backend capacity and storage availability zones."
+}

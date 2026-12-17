@@ -1,0 +1,2 @@
+Model,Input_Tokens,Generated_Tokens,Generation_Time_s,Tokens_Per_Second,Peak_VRAM_GiB
+Qwen/Qwen2.5-Coder-3B-Instruct,254,462,22.541790354,20.49526646928552,5.784295082092285

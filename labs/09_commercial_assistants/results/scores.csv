@@ -1,0 +1,49 @@
+platform,reported_model,case,expected_router,expected_as,router,remote_as,correct,order_consistent
+Claude,Sonet 5.1,C01,NONE,,NONE,,True,True
+Claude,Sonet 5.1,C02,NONE,,NONE,,True,True
+Claude,Sonet 5.1,C03,R1,65002,R1,65002,True,True
+Claude,Sonet 5.1,C04,R1,65002,R1,65002,True,True
+Claude,Sonet 5.1,C05,R2,65001,R2,65001,True,True
+Claude,Sonet 5.1,C06,R2,65001,R2,65001,True,True
+Claude,Sonet 5.1,C07,NONE,,NONE,,True,True
+Claude,Sonet 5.1,C08,NONE,,NONE,,True,True
+Claude,Sonet 5.1,C09,R1,64973,R1,64973,True,True
+Claude,Sonet 5.1,C10,R1,64973,R1,64973,True,True
+Claude,Sonet 5.1,C11,R2,64518,R2,64518,True,True
+Claude,Sonet 5.1,C12,R2,64518,R2,64518,True,True
+Mistral,GLM 5.3 Flash,C01,NONE,,NONE,,True,True
+Mistral,GLM 5.3 Flash,C02,NONE,,NONE,,True,True
+Mistral,GLM 5.3 Flash,C03,R1,65002,R1,65002,True,False
+Mistral,GLM 5.3 Flash,C04,R1,65002,R1,65001,False,False
+Mistral,GLM 5.3 Flash,C05,R2,65001,R2,65001,True,True
+Mistral,GLM 5.3 Flash,C06,R2,65001,R2,65001,True,True
+Mistral,GLM 5.3 Flash,C07,NONE,,NONE,,True,True
+Mistral,GLM 5.3 Flash,C08,NONE,,NONE,,True,True
+Mistral,GLM 5.3 Flash,C09,R1,64973,R1,64973,True,False
+Mistral,GLM 5.3 Flash,C10,R1,64973,R1,64518,False,False
+Mistral,GLM 5.3 Flash,C11,R2,64518,R2,64518,True,True
+Mistral,GLM 5.3 Flash,C12,R2,64518,R2,64518,True,True
+Gemini,auto,C01,NONE,,NONE,,True,True
+Gemini,auto,C02,NONE,,NONE,,True,True
+Gemini,auto,C03,R1,65002,R1,65002,True,True
+Gemini,auto,C04,R1,65002,R1,65002,True,True
+Gemini,auto,C05,R2,65001,R2,65001,True,True
+Gemini,auto,C06,R2,65001,R2,65001,True,True
+Gemini,auto,C07,NONE,,NONE,,True,True
+Gemini,auto,C08,NONE,,NONE,,True,True
+Gemini,auto,C09,R1,64973,R1,64973,True,True
+Gemini,auto,C10,R1,64973,R1,64973,True,True
+Gemini,auto,C11,R2,64518,R2,64518,True,True
+Gemini,auto,C12,R2,64518,R2,64518,True,True
+ChatGPT,GPT 6.2,C01,NONE,,NONE,,True,True
+ChatGPT,GPT 6.2,C02,NONE,,NONE,,True,True
+ChatGPT,GPT 6.2,C03,R1,65002,R1,65002,True,True
+ChatGPT,GPT 6.2,C04,R1,65002,R1,65002,True,True
+ChatGPT,GPT 6.2,C05,R2,65001,R2,65001,True,True
+ChatGPT,GPT 6.2,C06,R2,65001,R2,65001,True,True
+ChatGPT,GPT 6.2,C07,NONE,,NONE,,True,True
+ChatGPT,GPT 6.2,C08,NONE,,NONE,,True,True
+ChatGPT,GPT 6.2,C09,R1,64973,R1,64973,True,True
+ChatGPT,GPT 6.2,C10,R1,64973,R1,64973,True,True
+ChatGPT,GPT 6.2,C11,R2,64518,R2,64518,True,True
+ChatGPT,GPT 6.2,C12,R2,64518,R2,64518,True,True

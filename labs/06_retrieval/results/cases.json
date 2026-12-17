@@ -1,0 +1,86 @@
+[
+  {
+    "pair": 0,
+    "order": "12",
+    "fault": "NONE",
+    "expected": null,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR1 local AS 65001, neighbor R2 remote-as 65002\nR2 local AS 65002, neighbor R1 remote-as 65001"
+  },
+  {
+    "pair": 0,
+    "order": "21",
+    "fault": "NONE",
+    "expected": null,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR2 local AS 65002, neighbor R1 remote-as 65001\nR1 local AS 65001, neighbor R2 remote-as 65002"
+  },
+  {
+    "pair": 0,
+    "order": "12",
+    "fault": "R1",
+    "expected": 65002,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR1 local AS 65001, neighbor R2 remote-as 65123\nR2 local AS 65002, neighbor R1 remote-as 65001"
+  },
+  {
+    "pair": 0,
+    "order": "21",
+    "fault": "R1",
+    "expected": 65002,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR2 local AS 65002, neighbor R1 remote-as 65001\nR1 local AS 65001, neighbor R2 remote-as 65123"
+  },
+  {
+    "pair": 0,
+    "order": "12",
+    "fault": "R2",
+    "expected": 65001,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR1 local AS 65001, neighbor R2 remote-as 65002\nR2 local AS 65002, neighbor R1 remote-as 65234"
+  },
+  {
+    "pair": 0,
+    "order": "21",
+    "fault": "R2",
+    "expected": 65001,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR2 local AS 65002, neighbor R1 remote-as 65234\nR1 local AS 65001, neighbor R2 remote-as 65002"
+  },
+  {
+    "pair": 1,
+    "order": "12",
+    "fault": "NONE",
+    "expected": null,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR1 local AS 64518, neighbor R2 remote-as 64973\nR2 local AS 64973, neighbor R1 remote-as 64518"
+  },
+  {
+    "pair": 1,
+    "order": "21",
+    "fault": "NONE",
+    "expected": null,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR2 local AS 64973, neighbor R1 remote-as 64518\nR1 local AS 64518, neighbor R2 remote-as 64973"
+  },
+  {
+    "pair": 1,
+    "order": "12",
+    "fault": "R1",
+    "expected": 64973,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR1 local AS 64518, neighbor R2 remote-as 65123\nR2 local AS 64973, neighbor R1 remote-as 64518"
+  },
+  {
+    "pair": 1,
+    "order": "21",
+    "fault": "R1",
+    "expected": 64973,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR2 local AS 64973, neighbor R1 remote-as 64518\nR1 local AS 64518, neighbor R2 remote-as 65123"
+  },
+  {
+    "pair": 1,
+    "order": "12",
+    "fault": "R2",
+    "expected": 64518,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR1 local AS 64518, neighbor R2 remote-as 64973\nR2 local AS 64973, neighbor R1 remote-as 65234"
+  },
+  {
+    "pair": 1,
+    "order": "21",
+    "fault": "R2",
+    "expected": 64518,
+    "prompt": "Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.\nR2 local AS 64973, neighbor R1 remote-as 65234\nR1 local AS 64518, neighbor R2 remote-as 64973"
+  }
+]

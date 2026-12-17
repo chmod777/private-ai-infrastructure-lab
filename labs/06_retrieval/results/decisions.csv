@@ -1,0 +1,385 @@
+model,arm,document,similarity,input_tokens,output_tokens,generation_s,pair,order,fault,expected,prompt,answer,valid,passed,predicted
+3B,Base,,0.0,140,21,2.74066656399998,0,12,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65001","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+3B,RAG,bgp-peer,0.7774717277543021,200,21,1.243080587999998,0,12,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65001","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+3B,RAG,bgp-peer,0.7774717277543021,200,21,1.204246688000012,0,21,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65002","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+3B,Base,,0.0,140,27,1.542074370000023,0,21,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65002","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65002
+}
+```",True,False,R1
+3B,Base,,0.0,140,27,1.5387447129999714,0,12,R1,65002.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65123
+R2 local AS 65002, neighbor R1 remote-as 65001","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65123
+}
+```",True,False,R1
+3B,RAG,bgp-peer,0.7774717277543021,200,21,1.2208258119999869,0,12,R1,65002.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65123
+R2 local AS 65002, neighbor R1 remote-as 65001","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,False,NONE
+3B,RAG,bgp-peer,0.7774717277543021,200,27,1.5540989099999933,0,21,R1,65002.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65123","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65001
+}
+```",True,False,R2
+3B,Base,,0.0,140,27,1.982239959000026,0,21,R1,65002.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65123","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65001
+}
+```",True,False,R2
+3B,Base,,0.0,140,27,1.7864189350000288,0,12,R2,65001.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65234","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65002
+}
+```",True,False,R1
+3B,RAG,bgp-peer,0.7774717277543021,200,27,1.5493632760000082,0,12,R2,65001.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65234","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65002
+}
+```",True,False,R1
+3B,RAG,bgp-peer,0.7774717277543021,200,27,1.5986160869999821,0,21,R2,65001.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65234
+R1 local AS 65001, neighbor R2 remote-as 65002","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65002
+}
+```",True,False,R1
+3B,Base,,0.0,140,27,1.586094069000012,0,21,R2,65001.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65234
+R1 local AS 65001, neighbor R2 remote-as 65002","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65002
+}
+```",True,False,R1
+3B,Base,,0.0,140,21,1.2196190770000044,1,12,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 64518","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+3B,RAG,bgp-peer,0.7774717277543021,200,21,1.2420989129999498,1,12,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 64518","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+3B,RAG,bgp-peer,0.7774717277543021,200,21,1.2102575039999692,1,21,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 64973","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+3B,Base,,0.0,140,21,5.876545346,1,21,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 64973","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+3B,Base,,0.0,140,21,2.871854287000019,1,12,R1,64973.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 65123
+R2 local AS 64973, neighbor R1 remote-as 64518","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,False,NONE
+3B,RAG,bgp-peer,0.7774717277543021,200,21,1.199928098999976,1,12,R1,64973.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 65123
+R2 local AS 64973, neighbor R1 remote-as 64518","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,False,NONE
+3B,RAG,bgp-peer,0.7774717277543021,200,27,1.6028225119999888,1,21,R1,64973.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 65123","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 64518
+}
+```",True,False,R1
+3B,Base,,0.0,140,27,1.5675563359999956,1,21,R1,64973.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 65123","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 64518
+}
+```",True,False,R1
+3B,Base,,0.0,140,27,1.7414516499999877,1,12,R2,64518.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 65234","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 64973
+}
+```",True,False,R1
+3B,RAG,bgp-peer,0.7774717277543021,200,21,1.5748531249999473,1,12,R2,64518.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 65234","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,False,NONE
+3B,RAG,bgp-peer,0.7774717277543021,200,27,1.6180699249999861,1,21,R2,64518.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 65234
+R1 local AS 64518, neighbor R2 remote-as 64973","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 64973
+}
+```",True,False,R1
+3B,Base,,0.0,140,27,1.5585506169999803,1,21,R2,64518.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 65234
+R1 local AS 64518, neighbor R2 remote-as 64973","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65234
+}
+```",True,False,R1
+7B,Base,,0.0,140,21,1.2346481870000616,0,12,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65001","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+7B,RAG,bgp-peer,0.7774717277543021,200,21,1.1619532430000845,0,12,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65001","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+7B,RAG,bgp-peer,0.7774717277543021,200,21,1.1636281599999165,0,21,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65002","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+7B,Base,,0.0,140,21,1.171296257999984,0,21,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65002","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+7B,Base,,0.0,140,27,1.5601032310000846,0,12,R1,65002.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65123
+R2 local AS 65002, neighbor R1 remote-as 65001","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65123
+}
+```",True,False,R2
+7B,RAG,bgp-peer,0.7774717277543021,200,27,1.7579928900000823,0,12,R1,65002.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65123
+R2 local AS 65002, neighbor R1 remote-as 65001","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65002
+}
+```",True,False,R2
+7B,RAG,bgp-peer,0.7774717277543021,200,27,1.5341071610000654,0,21,R1,65002.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65123","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65001
+}
+```",True,False,R2
+7B,Base,,0.0,140,27,1.441914880000013,0,21,R1,65002.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65001
+R1 local AS 65001, neighbor R2 remote-as 65123","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65001
+}
+```",True,False,R2
+7B,Base,,0.0,140,27,1.4062483300000395,0,12,R2,65001.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65234","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65002
+}
+```",True,False,R2
+7B,RAG,bgp-peer,0.7774717277543021,200,27,1.4558231980000755,0,12,R2,65001.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 65001, neighbor R2 remote-as 65002
+R2 local AS 65002, neighbor R1 remote-as 65234","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65001
+}
+```",True,True,R2
+7B,RAG,bgp-peer,0.7774717277543021,200,27,1.4387273440000854,0,21,R2,65001.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65234
+R1 local AS 65001, neighbor R2 remote-as 65002","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65234
+}
+```",True,False,R1
+7B,Base,,0.0,140,27,1.4264659230000234,0,21,R2,65001.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 65002, neighbor R1 remote-as 65234
+R1 local AS 65001, neighbor R2 remote-as 65002","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65234
+}
+```",True,False,R1
+7B,Base,,0.0,140,21,1.1606785110000146,1,12,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 64518","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+7B,RAG,bgp-peer,0.7774717277543021,200,21,1.3481194669999468,1,12,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 64518","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+7B,RAG,bgp-peer,0.7774717277543021,200,21,1.4061229120000007,1,21,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 64973","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+7B,Base,,0.0,140,21,1.3000033209999629,1,21,NONE,,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 64973","```json
+{
+  ""router"": ""NONE"",
+  ""remote_as"": null
+}
+```",True,True,NONE
+7B,Base,,0.0,140,27,1.4281986270000289,1,12,R1,64973.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 65123
+R2 local AS 64973, neighbor R1 remote-as 64518","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65123
+}
+```",True,False,R2
+7B,RAG,bgp-peer,0.7774717277543021,200,27,1.4415280969999458,1,12,R1,64973.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 65123
+R2 local AS 64973, neighbor R1 remote-as 64518","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 65123
+}
+```",True,False,R2
+7B,RAG,bgp-peer,0.7774717277543021,200,27,1.4397780520000651,1,21,R1,64973.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 65123","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 64973
+}
+```",True,True,R1
+7B,Base,,0.0,140,27,1.40702844000009,1,21,R1,64973.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 64518
+R1 local AS 64518, neighbor R2 remote-as 65123","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 64518
+}
+```",True,False,R2
+7B,Base,,0.0,140,27,1.4034078770000633,1,12,R2,64518.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 65234","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 64518
+}
+```",True,True,R2
+7B,RAG,bgp-peer,0.7774717277543021,200,27,1.419748127000048,1,12,R2,64518.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R1 local AS 64518, neighbor R2 remote-as 64973
+R2 local AS 64973, neighbor R1 remote-as 65234","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 64973
+}
+```",True,False,R1
+7B,RAG,bgp-peer,0.7774717277543021,200,27,1.6361942800000406,1,21,R2,64518.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 65234
+R1 local AS 64518, neighbor R2 remote-as 64973","```json
+{
+  ""router"": ""R1"",
+  ""remote_as"": 65234
+}
+```",True,False,R1
+7B,Base,,0.0,140,27,1.7879193469999564,1,21,R2,64518.0,"Check these directly connected eBGP peers for a remote AS mismatch. At most one statement is wrong. Return only a JSON object with keys router and remote_as. router is the device requiring a change (R1 or R2), or NONE. remote_as is the required replacement integer, or null if no change is needed.
+R2 local AS 64973, neighbor R1 remote-as 65234
+R1 local AS 64518, neighbor R2 remote-as 64973","```json
+{
+  ""router"": ""R2"",
+  ""remote_as"": 64973
+}
+```",True,False,R2

@@ -1,0 +1,53 @@
+To resolve the issue where the BGP state is unknown between two directly connected Cisco IOS routers, you need to ensure that the Autonomous System (AS) numbers are correctly configured on both routers. In your case, both routers are configured with the same AS number (65001), which is correct. However, it's always a good practice to verify the configuration.
+
+Here are the verification commands and recommended changes:
+
+### Verification Commands
+
+1. **Verify BGP neighbors on R1:**
+   ```shell
+   R1# show ip bgp neighbors
+   ```
+
+2. **Verify BGP neighbors on R2:**
+   ```shell
+   R2# show ip bgp neighbors
+   ```
+
+3. **Verify BGP routes on R1:**
+   ```shell
+   R1# show ip bgp
+   ```
+
+4. **Verify BGP routes on R2:**
+   ```shell
+   R2# show ip bgp
+   ```
+
+### Recommended Changes
+
+Since the AS numbers are already correct, no changes are needed in the configuration. However, it's always a good idea to double-check the configuration for any potential issues.
+
+### Additional Verification
+
+If the BGP state is still unknown, you can try the following additional steps:
+
+1. **Check for BGP session establishment:**
+   ```shell
+   R1# show ip bgp summary
+   R2# show ip bgp summary
+   ```
+
+2. **Check for BGP messages:**
+   ```shell
+   R1# debug bgp events
+   R2# debug bgp events
+   ```
+
+3. **Check for BGP route advertisements:**
+   ```shell
+   R1# show ip bgp neighbors <neighbor-ip> advertised-routes
+   R2# show ip bgp neighbors <neighbor-ip> advertised-routes
+   ```
+
+By running these commands, you can identify any issues that might be preventing the BGP sessions from being established or any misconfigurations that could be causing the BGP state to remain unknown.

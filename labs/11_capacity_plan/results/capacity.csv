@@ -1,0 +1,6 @@
+year,users,requests,nodes,GPUs,rack_U,allocated_m2,design_kW,facility_kWh,spare_check
+1,100,528000,2,2,6,0.357,2.33,12816,Within U and kW budget
+2,120,633600,2,2,6,0.357,2.33,12816,Within U and kW budget
+3,144,760320,3,3,8,0.476,3.43,18399,Within U and kW budget
+4,173,913440,3,3,8,0.476,3.43,18399,Within U and kW budget
+5,208,1098240,3,3,8,0.476,3.43,18399,Within U and kW budget

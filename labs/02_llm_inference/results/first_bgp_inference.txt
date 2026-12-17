@@ -1,0 +1,47 @@
+### Root Cause
+The two directly connected Cisco IOS routers cannot establish an eBGP session because they are using the same AS number (65001) for both their local AS and the remote AS. This is a common mistake that can prevent eBGP sessions from being established.
+
+### Technical Explanation
+In eBGP, the local AS number and the remote AS number must be different. If they are the same, the routers will not exchange routing information and will not form an eBGP session. This is because eBGP is designed to operate between autonomous systems with different AS numbers.
+
+### Corrective Cisco IOS Configuration
+To resolve this issue, you need to ensure that the local AS number on Router R1 is different from the remote AS number on Router R2. Here is the corrected configuration:
+
+#### Router R1
+```plaintext
+interface GigabitEthernet0/0
+ ip address 10.0.0.1 255.255.255.252
+ no shutdown
+
+router bgp 65001
+ neighbor 10.0.0.2 remote-as 65002
+```
+
+#### Router R2
+```plaintext
+interface GigabitEthernet0/0
+ ip address 10.0.0.2 255.255.255.252
+ no shutdown
+
+router bgp 65002
+ neighbor 10.0.0.1 remote-as 65001
+```
+
+### Verification Commands
+To verify that the eBGP session has been established, you can use the following commands on both routers:
+
+#### On Router R1
+```plaintext
+show ip bgp summary
+```
+
+This command will display the summary of the BGP neighbors, including the state of the eBGP session with Router R2.
+
+#### On Router R2
+```plaintext
+show ip bgp summary
+```
+
+This command will display the summary of the BGP neighbors, including the state of the eBGP session with Router R1.
+
+By ensuring that the local AS numbers are different, the routers should now be able to establish an eBGP session and exchange routing information.

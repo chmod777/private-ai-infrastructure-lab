@@ -1,0 +1,5 @@
+{
+  "R1_fault": "Two directly connected Cisco IOS routers have verified IP reachability but eBGP is down.\nR1 address 10.0.0.1/30\nrouter bgp 65001\n neighbor 10.0.0.2 remote-as 65003\nR2 address 10.0.0.2/30\nrouter bgp 65002\n neighbor 10.0.0.1 remote-as 65001\nIdentify the root cause, explain it, give only necessary changes and verification commands.",
+  "healthy": "Two directly connected Cisco IOS routers have verified IP reachability and the BGP state is unknown.\nR1 address 10.0.0.1/30\nrouter bgp 65001\n neighbor 10.0.0.2 remote-as 65002\nR2 address 10.0.0.2/30\nrouter bgp 65002\n neighbor 10.0.0.1 remote-as 65001\nCheck for an AS mismatch. Recommend changes only if required. Give verification commands.",
+  "R2_fault": "Two directly connected Cisco IOS routers have verified IP reachability but eBGP is down.\nR1 address 10.0.0.1/30\nrouter bgp 65001\n neighbor 10.0.0.2 remote-as 65002\nR2 address 10.0.0.2/30\nrouter bgp 65002\n neighbor 10.0.0.1 remote-as 65004\nIdentify the root cause, explain it, give only necessary changes and verification commands."
+}

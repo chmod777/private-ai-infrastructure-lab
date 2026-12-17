@@ -1,0 +1,83 @@
+[
+  {
+    "users": 100,
+    "requests_day": 20,
+    "days_month": 22,
+    "input_tokens": 2000,
+    "output_tokens": 500,
+    "annual_growth": 0.2,
+    "eur_per_usd": 0.92,
+    "api_in_usd": 1,
+    "api_out_usd": 5,
+    "seat_usd": 25,
+    "staff_eur_h": 75,
+    "external_share": 0.0,
+    "contractor_eur_h": 110,
+    "nodes": 2,
+    "gpus_per_node": 1,
+    "server_ex_gpu": 8500,
+    "gpu": 4500,
+    "shared_storage": 3500,
+    "network_optics": 1800,
+    "rack_fitout": 0,
+    "server_u": 2,
+    "shared_u": 2,
+    "spare_u": 12,
+    "spare_kw": 4,
+    "design_kw_node": 1.1,
+    "rack_area_m2": 2.5,
+    "rack_u": 42,
+    "floor_eur_m2_month": 160,
+    "idle_w": 210,
+    "loaded_w": 720,
+    "busy_fraction": 0.45,
+    "shared_w": 130,
+    "pue": 1.45,
+    "eur_kwh": 0.18,
+    "support_fraction": 0.08,
+    "license_node_year": 0,
+    "backup_month": 90,
+    "connectivity_month": 60,
+    "expected_incidents_month": 2,
+    "hours_incident": 3,
+    "releases_year": 4,
+    "hours_release": 12,
+    "expansion_year": 3,
+    "added_nodes": 1,
+    "refresh_year": 5,
+    "cloud_vm_eur_h": 1.25,
+    "cloud_hours_month": 730,
+    "cloud_storage_network_month": 180,
+    "api_app_month": 95
+  },
+  {
+    "Design and sizing": 24,
+    "Procurement and rack installation": 24,
+    "OS, drivers, firmware and network": 32,
+    "Serving, RAG and access controls": 56,
+    "Performance tests and acceptance": 32,
+    "Documentation and training": 16
+  },
+  {
+    "Infrastructure operations per node": 3,
+    "Monitoring and security": 6,
+    "RAG content and quality tests": 8,
+    "Backups and recovery drills": 3,
+    "Capacity review and change management": 3
+  },
+  {
+    "GPU cloud": [
+      120,
+      25
+    ],
+    "API": [
+      72,
+      12
+    ],
+    "Seats": [
+      24,
+      5
+    ]
+  },
+  []
+]

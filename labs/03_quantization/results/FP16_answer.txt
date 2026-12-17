@@ -1,0 +1,37 @@
+The root cause of the issue is that the BGP sessions between R1 and R2 are not established due to incorrect configuration or misconfiguration. The correct configuration should be as follows:
+
+**R1 Configuration:**
+```plaintext
+router bgp 65001
+neighbor 10.0.0.2 remote-as 65003
+```
+
+**R2 Configuration:**
+```plaintext
+router bgp 65002
+neighbor 10.0.0.1 remote-as 65001
+```
+
+**Verification Commands:**
+
+1. **Check BGP Neighbor Status on R1:**
+   ```plaintext
+   show ip bgp neighbors
+   ```
+
+2. **Check BGP Neighbor Status on R2:**
+   ```plaintext
+   show ip bgp neighbors
+   ```
+
+3. **Check BGP Routing Table on R1:**
+   ```plaintext
+   show ip route bgp
+   ```
+
+4. **Check BGP Routing Table on R2:**
+   ```plaintext
+   show ip route bgp
+   ```
+
+By ensuring that both routers have the correct BGP configuration with the same remote AS number, the BGP sessions will be established, and the eBGP connectivity will be restored.

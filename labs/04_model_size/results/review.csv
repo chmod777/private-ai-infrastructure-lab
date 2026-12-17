@@ -1,0 +1,7 @@
+model,case,passed,evidence
+3B,R1_fault,False,No fault located or specific fix supplied.
+3B,healthy,False,Correctly leaves both peers unchanged but incorrectly claims both use AS 65001.
+3B,R2_fault,False,Changes both peers to their own AS instead of setting R2 to 65001.
+7B,R1_fault,False,Correct target values but marks R2 as corrected and fails to isolate the faulty statement.
+7B,healthy,False,No explicit cross-check of both actual peers. Gives conditional examples using unchanged values.
+7B,R2_fault,False,Attributes 65004 to R1 and leaves the R2 fault intact.

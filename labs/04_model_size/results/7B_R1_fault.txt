@@ -1,0 +1,42 @@
+The issue with eBGP being down could be due to several reasons such as missing BGP configuration on one of the routers, incorrect AS numbers, or issues with the interface configurations.
+
+### Root Cause:
+- **AS Number Mismatch**: The AS number should match between the two routers for BGP to establish a session.
+- **Missing BGP Configuration**: Ensure that both routers have the correct BGP configuration.
+- **Interface Issues**: Verify that the interfaces used for BGP are correctly configured and operational.
+
+### Necessary Changes:
+
+#### R1 Configuration:
+```plaintext
+router bgp 65001
+ neighbor 10.0.0.2 remote-as 65002  # Corrected AS number
+```
+
+#### R2 Configuration:
+```plaintext
+router bgp 65002
+ neighbor 10.0.0.1 remote-as 65001  # Corrected AS number
+```
+
+### Verification Commands:
+
+#### Check BGP Neighbors:
+```bash
+show ip bgp summary
+```
+This command will show the status of BGP neighbors. It should indicate that the BGP session is established.
+
+#### Check Interface Status:
+```bash
+show ip interface brief
+```
+Ensure that the interfaces used for BGP are up and running.
+
+#### Check BGP Logs:
+```bash
+show logging | include BGP
+```
+This command will display any recent logs related to BGP, which can help identify if there were any errors during the establishment of the BGP session.
+
+By making these changes and verifying the configurations, you should be able to resolve the issue with eBGP being down.

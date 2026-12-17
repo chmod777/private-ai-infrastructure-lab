@@ -1,0 +1,48 @@
+The issue with eBGP being down between R1 and R2 could be due to several reasons such as incorrect BGP configuration, missing or incorrect peer group settings, or issues with the underlying IP connectivity.
+
+### Root Cause Analysis
+
+1. **Incorrect AS Number Configuration:**
+   - In R1's BGP configuration, the `remote-as` for the neighbor should be 65002 (the AS number of R2), not 65004.
+   
+2. **Missing or Incorrect Peer Group Settings:**
+   - Ensure that both routers have the correct peer groups configured if they are using them.
+
+3. **Underlying IP Connectivity Issues:**
+   - Verify that there are no issues with the underlying IP connectivity between R1 and R2.
+
+### Necessary Changes
+
+#### Change in R1's BGP Configuration:
+```plaintext
+router bgp 65001
+ neighbor 10.0.0.2 remote-as 65002
+```
+
+#### Verification Commands
+
+1. **Check BGP Neighbors:**
+   ```bash
+   show ip bgp summary
+   ```
+   This command will display the status of BGP neighbors. Look for the neighbor at 10.0.0.2 and ensure its state is "Established".
+
+2. **Check BGP Logs:**
+   ```bash
+   show logging | include BGP
+   ```
+   This command will display any recent BGP-related logs that might indicate why the BGP session is not established.
+
+3. **Verify IP Reachability:**
+   ```bash
+   ping 10.0.0.2
+   ```
+   This command will check if there is IP reachability between R1 and R2.
+
+4. **Check Interface Status:**
+   ```bash
+   show interfaces
+   ```
+   Ensure that the interfaces connecting R1 and R2 are up and running.
+
+By making the necessary changes and verifying the configurations and statuses, you should be able to resolve the issue with eBGP being down between R1 and R2.
