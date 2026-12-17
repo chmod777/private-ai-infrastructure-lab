@@ -156,8 +156,8 @@ brief=f"""<!doctype html><meta charset="utf-8"><title>Existing DC · LLM decisio
 <h2>04 / Sensitivity</h2>{table(sens)}
 <h2>05 / Decision gates</h2>
 <p>The T4 lab completed four requests in 7.83 seconds batched versus 19.54 seconds serially. The lab used 512 input and 64 output tokens. The cost scenario assumes {A['input_tokens']} in and {A['output_tokens']} out. Test representative arrivals and one-host failure before sizing.</p>
-<p>The rule engine matched 12/12 synthetic peer checks. The 7B model with retrieval corrected 2/8 faults. Validate identity and scope, apply deterministic checks, suppress conflicting model output and require engineer review. No autonomous write access. Repeat vendor tests with independent prompts before procurement.</p>
-<ul>"""+''.join(f"<li><b>{k}</b> — {v}</li>" for k,v in pending)+"""</ul><p>Pricing references · <a href="https://developers.openai.com/api/docs/pricing">OpenAI API</a> · <a href="https://openai.com/business/pricing/">Business seats</a>. See inputs.json for assumptions and ledger.csv for each cost.</p>"""
+<p>The rule engine matched 12/12 synthetic peer checks. With retrieval, the 7B model corrected two of eight faults. Validate identity and scope, apply deterministic checks, suppress conflicting model output and require engineer review. No autonomous write access. Repeat vendor tests with independent prompts before procurement.</p>
+<ul>"""+''.join(f"<li><b>{k}</b><br>{v}</li>" for k,v in pending)+"""</ul><p>Pricing references · <a href="https://developers.openai.com/api/docs/pricing">OpenAI API</a> · <a href="https://openai.com/business/pricing/">Business seats</a>. See inputs.json for assumptions and ledger.csv for each cost.</p>"""
 (out/"decision.html").write_text(brief,encoding="utf-8")
 archive=shutil.make_archive("DC_Strategy_v2","zip",out)
 print(archive)

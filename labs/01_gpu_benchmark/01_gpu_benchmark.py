@@ -209,7 +209,7 @@ ax.yaxis.set_major_formatter(
 
 format_chart(
     ax,
-    "Matrix Multiplication — Execution Latency",
+    "Matrix multiplication latency",
     "Median latency (ms, logarithmic scale)"
 )
 
@@ -253,7 +253,7 @@ ax.set_ylim(0, df["TFLOPS"].max() * 1.35)
 
 format_chart(
     ax,
-    "Computational Throughput — CPU vs GPU",
+    "CPU and GPU throughput",
     "Throughput (TFLOPS)"
 )
 
@@ -653,7 +653,7 @@ axes[0].fill_between(
     data["Max_TFLOPS"],
     color=TEAL,
     alpha=0.15,
-    label="Min–Max range"
+    label="Observed range"
 )
 
 axes[0].set_ylabel("TFLOPS")

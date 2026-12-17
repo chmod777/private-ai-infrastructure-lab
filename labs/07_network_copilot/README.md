@@ -1,6 +1,6 @@
 # 07 · Network copilot
 
-Validate two directly connected eBGP peers. The rule engine owns the decision. The model offers a second opinion.
+Enter the local and remote AS numbers for two peers. Python checks both directions. You can compare the result with a second opinion from Qwen 7B.
 
 [Notebook](07_network_copilot.ipynb) · [Python source](07_network_copilot.py) · [Recorded results](results/) · [All labs](../../README.md)
 

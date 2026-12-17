@@ -1701,7 +1701,7 @@ with zipfile.ZipFile(archive) as z:
     assert z.testzip() is None
 
     for item in z.namelist():
-        print(f"✓ {item}")
+        print(f"{item}")
 
     print(f"\nTotal files: {len(z.namelist())}")
 
